@@ -1,0 +1,8 @@
+These fonts are licensed under the SIL Open Font License 1.1 (OFL).
+
+- Fredoka One — Google Fonts / Fontsource (OFL)
+- Nunito Bold — Google Fonts (OFL)
+- Secular One — Google Fonts (OFL)
+- Varela Round — Google Fonts (OFL)
+
+See https://openfontlicense.org/

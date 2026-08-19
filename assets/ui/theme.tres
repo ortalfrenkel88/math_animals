@@ -1,0 +1,73 @@
+[gd_resource type="Theme" load_steps=5 format=3]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn"]
+bg_color = Color(1, 0.823529, 0.4, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.352941, 0.172549, 0.513726, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+content_margin_left = 16.0
+content_margin_top = 12.0
+content_margin_right = 16.0
+content_margin_bottom = 12.0
+shadow_color = Color(0.176471, 0.105882, 0.313726, 0.3)
+shadow_size = 4
+shadow_offset = Vector2(0, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(1, 1, 1, 0.96)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.0666667, 0.541176, 0.698039, 1)
+corner_radius_top_left = 24
+corner_radius_top_right = 24
+corner_radius_bottom_right = 24
+corner_radius_bottom_left = 24
+shadow_color = Color(0.176471, 0.105882, 0.313726, 0.2)
+shadow_size = 8
+shadow_offset = Vector2(0, 4)
+content_margin_left = 16.0
+content_margin_top = 12.0
+content_margin_right = 16.0
+content_margin_bottom = 12.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cream"]
+bg_color = Color(1, 0.972549, 0.905882, 0.98)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.937255, 0.34902, 0.435294, 1)
+corner_radius_top_left = 28
+corner_radius_top_right = 28
+corner_radius_bottom_right = 28
+corner_radius_bottom_left = 28
+shadow_color = Color(0.176471, 0.105882, 0.313726, 0.15)
+shadow_size = 6
+shadow_offset = Vector2(0, 3)
+content_margin_left = 20.0
+content_margin_top = 16.0
+content_margin_right = 20.0
+content_margin_bottom = 16.0
+
+[resource]
+default_font_size = 26
+Button/colors/font_color = Color(0.352941, 0.172549, 0.513726, 1)
+Button/colors/font_hover_color = Color(0.352941, 0.172549, 0.513726, 1)
+Button/colors/font_pressed_color = Color(0.352941, 0.172549, 0.513726, 1)
+Button/colors/font_disabled_color = Color(0.352941, 0.172549, 0.513726, 0.5)
+Button/font_sizes/font_size = 28
+Button/styles/normal = SubResource("StyleBoxFlat_btn")
+Button/styles/hover = SubResource("StyleBoxFlat_btn")
+Button/styles/pressed = SubResource("StyleBoxFlat_btn")
+Button/styles/disabled = SubResource("StyleBoxFlat_btn")
+Label/colors/font_color = Color(0.352941, 0.172549, 0.513726, 1)
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_panel")
+Panel/styles/panel = SubResource("StyleBoxFlat_cream")

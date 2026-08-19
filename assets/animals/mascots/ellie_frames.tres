@@ -1,0 +1,41 @@
+[gd_resource type="SpriteFrames" load_steps=2 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/animals/mascots/ellie_spritesheet.png" id="1"]
+
+[resource]
+animations = [{
+"frames": [{"duration": 1.0, "texture": ExtResource("1")}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("1")}],
+"loop": false,
+"name": &"happy",
+"speed": 5.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("1")}],
+"loop": false,
+"name": &"sad",
+"speed": 5.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("1")}],
+"loop": true,
+"name": &"celebrate",
+"speed": 5.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("1")}],
+"loop": false,
+"name": &"hint",
+"speed": 5.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("1")}],
+"loop": false,
+"name": &"intro",
+"speed": 5.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("1")}],
+"loop": false,
+"name": &"counting",
+"speed": 5.0
+}]

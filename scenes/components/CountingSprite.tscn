@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://countingsprite001"]
+
+[ext_resource type="Script" path="res://scripts/CountingSprite.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/animals/counting/benny_count.png" id="2"]
+
+[node name="CountingSprite" type="TextureButton"]
+custom_minimum_size = Vector2(60, 60)
+texture_normal = ExtResource("2")
+script = ExtResource("1")

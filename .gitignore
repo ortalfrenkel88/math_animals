@@ -1,0 +1,17 @@
+# Godot 4+
+.godot/
+*.translation
+import/
+
+# OS
+.DS_Store
+
+# Export
+export/
+build/
+*.apk
+*.aab
+*.ipa
+
+# User saves (local testing)
+save_data.json

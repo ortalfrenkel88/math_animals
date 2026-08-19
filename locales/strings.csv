@@ -1,0 +1,44 @@
+keys,en,he
+app_name,MathAnimals,חיות המספרים
+home_subtitle,Learn math with animal friends!,לומדים חשבון עם חברים!
+btn_play,Play!,שחק!
+btn_settings,Settings,הגדרות
+btn_retry,Try Again,נסה שוב
+btn_next,Next Level,שלב הבא
+btn_home,Home,בית
+btn_skip,Skip,דלג
+lbl_level,Level %d,שלב %d
+lbl_stars,Stars,כוכבים
+lbl_lives,Lives,חיות
+lbl_pause,Paused,מושהה
+btn_resume,Resume,המשך
+btn_quit_level,Quit Level,צא מהשלב
+q_addition,What is %d + %d ?,כמה זה %d ועוד %d ?
+q_subtraction,What is %d - %d ?,כמה זה %d פחות %d ?
+q_multiplication,What is %d × %d ?,כמה זה %d כפול %d ?
+q_division,What is %d ÷ %d ?,כמה זה %d חלקי %d ?
+q_count_add,How many %s are there in total?,כמה %s יש בסך הכול?
+q_count_sub,How many %s are left?,כמה %s נשארו?
+animal_bunny,bunnies,ארנבות
+animal_frog,frogs,צפרדעים
+animal_cat,cats,חתולים
+animal_lion,lions,אריות
+animal_elephant,elephants,פילים
+animal_fox,foxes,שועלים
+animal_owl,owls,ינשופים
+animal_unicorn,unicorns,חד-קרנים
+level_complete,Amazing! Level Complete!,מדהים! סיימת את השלב!
+level_fail,Oops! Let's try again!,אופס! בוא ננסה שוב!
+hint_text,Try counting the animals!,נסה לספור את החיות!
+settings_sound,Sound,צלילים
+settings_music,Music,מוזיקה
+settings_timer,Show Timer,הצג טיימר
+settings_language,Language,שפה
+lang_en,English,אנגלית
+lang_he,Hebrew,עברית
+grow_up_msg,You're so smart — now let's try bigger numbers!,כל הכבוד! עכשיו ננסה מספרים גדולים יותר!
+tutorial_step_1,Hi! I'm Benny! Let's count together!,שלום! אני בני! בוא נספור ביחד!
+tutorial_step_2,Count the animals!,תספור את החיות!
+tutorial_step_3,Tap the right answer!,לחץ על התשובה הנכונה!
+back_confirm,Quit this level?,לצאת מהשלב?
+save_error,Couldn't save progress.,לא ניתן לשמור התקדמות.
